@@ -375,6 +375,12 @@
     var currentZoom = 1;
     function zoomIn() { if (currentZoom < 1.5) { currentZoom += 0.1; paper.style.zoom = currentZoom; } }
     function zoomOut() { if (currentZoom > 0.5) { currentZoom -= 0.1; paper.style.zoom = currentZoom; } }
+} catch (e) {
+    document.body.innerHTML += "<h1 style='color:red;'>ОШИБКА: " + e.message + "</h1>";
+}
 </script>
 </body>
 </html>
+<script>
+try {
+    // Твой код
